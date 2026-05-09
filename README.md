@@ -20,7 +20,7 @@ To automate sentiment analysis of product reviews and extract meaningful insight
 
 ---
 
-## ⚙️ Methodology
+##  Methodology
 1. Data Cleaning
    - Removed null values and duplicates
    - Filtered relevant columns
@@ -56,14 +56,14 @@ To automate sentiment analysis of product reviews and extract meaningful insight
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 SentimentAnalysis_Shibom/
 ├── README.md   ← create this
 ├── analysis.ipynb
 ├── Reviews.csv
 ├── summary.pdf
 └── charts/
-## 📊 Visualizations
+##  Visualizations
 
 ![chart1_bar](Notebook/Charts/chart1_bar.png)
 
